@@ -38,6 +38,44 @@
                 "sdmc:/switch/openrct2/"
             ],
             "requiredDeletion": []
+        },
+        {
+            "name": "hbmenu-grid",
+            "title": "hbmenu grid",
+            "author": "TheOcarinaGuy (based on nx-hbmenu by switchbrew, ounce-hbmenu by ouncebrew)",
+            "version": "1.0.0",
+            "description": "The Homebrew Menu as a grid: see all your homebrew at once.",
+            "details": "The stock Homebrew Menu shows your apps in one long row, about six at a time. hbmenu grid lays them out in rows and columns (15 on screen, 5 x 3) with a big preview of the selected app.\n\nScroll with the D-pad, L/R (one row), ZL/ZR (one page) or by swiping the grid. Comes with three game-cartridge themes (Night, Shelf, Sunset) on the release page.\n\nThis installs it as an app in sdmc:/switch/hbmenu-grid/ so you can try it safely. To make it your main menu, back up sdmc:/hbmenu.nro and copy this hbmenu.nro over it.",
+            "category": "Customization",
+            "url": "https://github.com/theOcarinaGuy/hbmenu-grid",
+            "file": "hbmenu.nro",
+            "direct_url": "https://github.com/theOcarinaGuy/hbmenu-grid/releases/latest/download",
+            "path": "sdmc:/switch/hbmenu-grid/",
+            "license": "ISC",
+            "changelog": "1.0.0: Initial release.",
+            "UpdateDateTime": "30/11/2026 10:00",
+            "userDeletion": [
+                "sdmc:/switch/hbmenu-grid/"
+            ],
+            "requiredDeletion": []
+        },
+        {
+            "name": "hozon",
+            "title": "Hozon",
+            "author": "TheOcarinaGuy",
+            "version": "0.2.1",
+            "description": "Two-way save sync between your Switch 2 and a folder on your PC.",
+            "details": "Hozon opens your console's game saves and syncs them with a folder on your PC in one button press, in both directions: it uploads what changed on the console, downloads what changed on the PC, and asks when both changed. Use it to carry a save between your Switch 2 and an emulator or another device.\n\nNeeds the small Hozon server running on your PC (Windows, macOS or Linux, download from the release page) and a hozon.ini in sdmc:/switch/hozon/ - the server's setup wizard writes it. Back up your saves before the first sync.",
+            "category": "Tools",
+            "url": "https://github.com/theOcarinaGuy/hozon-switch2",
+            "file": "hozon.nro",
+            "direct_url": "https://github.com/theOcarinaGuy/hozon-switch2/releases/latest/download",
+            "path": "sdmc:/switch/hozon/",
+            "license": "MIT",
+            "changelog": "0.2.1: Latest release, see GitHub for details.",
+            "UpdateDateTime": "30/11/2026 10:00",
+            "userDeletion": [],
+            "requiredDeletion": []
         }
     ]
 }
