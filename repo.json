@@ -43,7 +43,7 @@
             "name": "hbmenu-grid",
             "title": "hbmenu grid",
             "author": "TheOcarinaGuy (based on nx-hbmenu by switchbrew, ounce-hbmenu by ouncebrew)",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "description": "The Homebrew Menu as a grid: see all your homebrew at once.",
             "details": "The stock Homebrew Menu shows your apps in one long row, about six at a time. hbmenu grid lays them out in rows and columns (15 on screen, 5 x 3) with a big preview of the selected app.\n\nScroll with the D-pad, L/R (one row), ZL/ZR (one page) or by swiping the grid. Comes with three game-cartridge themes (Night, Shelf, Sunset) on the release page.\n\nThis installs it as an app in sdmc:/switch/hbmenu-grid/ so you can try it safely. To make it your main menu, back up sdmc:/hbmenu.nro and copy this hbmenu.nro over it.",
             "category": "Customization",
@@ -52,8 +52,8 @@
             "direct_url": "https://github.com/theOcarinaGuy/hbmenu-grid/releases/latest/download",
             "path": "sdmc:/switch/hbmenu-grid/",
             "license": "ISC",
-            "changelog": "1.0.0: Initial release.",
-            "UpdateDateTime": "30/11/2026 10:00",
+            "changelog": "1.0.1: Long app names fit inside the cart tiles.\n1.0.0: Initial release.",
+            "UpdateDateTime": "01/12/2026 10:00",
             "userDeletion": [
                 "sdmc:/switch/hbmenu-grid/"
             ],
